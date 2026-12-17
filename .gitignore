@@ -1,0 +1,24 @@
+# Dependencies & build outputs
+node_modules/
+ecommerce-backend/node_modules/
+ecommerce-client/node_modules/
+ecommerce-client/dist/
+dist/
+build/
+
+# Environment & credentials
+.env
+*.env
+!*.env.example
+ecommerce-backend/.env
+ecommerce-backend/*firebase-adminsdk*.json
+
+# Local uploads & generated artifacts
+ecommerce-backend/uploads/
+*.log
+
+# OS, docs & editor files
+.DS_Store
+**/.DS_Store
+*.docx
+~$*.docx
